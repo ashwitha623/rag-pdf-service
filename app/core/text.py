@@ -12,7 +12,7 @@ STOPWORDS = frozenset(
     then there these they this to too was we were what when where which while who whom why will
     with would you your about above after again all also am any because before being below between
     both during each few further here more most other over own same some through under until up
-    very""".split()
+    very""".split()  # noqa: SIM905 - easier to maintain than a 100-item literal
 )
 
 

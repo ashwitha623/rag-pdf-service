@@ -8,6 +8,7 @@
 from __future__ import annotations
 
 import hashlib
+from itertools import pairwise
 
 import numpy as np
 from langchain_core.embeddings import Embeddings
@@ -29,7 +30,7 @@ class HashingEmbeddings(Embeddings):
 
     def _features(self, text: str) -> list[str]:
         tokens = tokenize(text)
-        bigrams = [f"{a}_{b}" for a, b in zip(tokens, tokens[1:], strict=False)]
+        bigrams = [f"{a}_{b}" for a, b in pairwise(tokens)]
         return tokens + bigrams
 
     def _embed(self, text: str) -> list[float]:
