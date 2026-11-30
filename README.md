@@ -1,6 +1,6 @@
 # RAG PDF Service
 
-[![CI](https://github.com/yugundhar-gurjalwar/rag-pdf-service/actions/workflows/ci.yml/badge.svg)](https://github.com/yugundhar-gurjalwar/rag-pdf-service/actions/workflows/ci.yml)
+[![CI](https://github.com/ashwitha623/rag-pdf-service/actions/workflows/ci.yml/badge.svg)](https://github.com/ashwitha623/rag-pdf-service/actions/workflows/ci.yml)
 
 An async **FastAPI** service for Retrieval-Augmented Generation over PDFs. Upload documents, ask
 questions, and get concise answers with **page-level citations**. It is built with LangChain
